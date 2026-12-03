@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & local env
+.env
+
+# Large artifacts / generated data (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/debug_visualizations/*
+!data/debug_visualizations/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+runs/*
+!runs/.gitkeep
+wandb/
